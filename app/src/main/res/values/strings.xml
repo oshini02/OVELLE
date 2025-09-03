@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">OVELLE</string>
+
+    <resources>
+        <!-- App General -->
+        <string name="app_name">Ovelle</string>
+
+        <!-- Common -->
+        <string name="back_button">Back</string>
+        <string name="email">Email</string>
+        <string name="password">Password</string>
+
+        <!-- Login -->
+        <string name="login_title">Login</string>
+        <string name="login_button">Login</string>
+        <string name="signup_prompt">Don't have an account? Sign up</string>
+
+        <!-- Signup -->
+        <string name="signup_title">SignUp</string>
+        <string name="signup_button">SignUp</string>
+    </resources>
+
+</resources>

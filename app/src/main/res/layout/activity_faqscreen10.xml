@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/colorPrimary"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="FAQ"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorSecondary"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:text="How do I place an order?\n- Add products to your cart and proceed to checkout."
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:text="What payment methods are accepted?\n- We accept Cash on Delivery and Credit/Debit Cards."
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:text="Can I return a product?\n- Yes, returns are accepted within 7 days."
+            android:layout_marginBottom="8dp"/>
+    </LinearLayout>
+</ScrollView>

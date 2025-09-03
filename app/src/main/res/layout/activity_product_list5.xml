@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorSecondary"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Toolbar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="space_between"
+        android:orientation="horizontal"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:id="@+id/tvBack"
+            android:text="Home"
+            android:textColor="@color/colorSecondary"
+            android:textSize="16sp" />
+
+        <ImageView
+            android:src="@drawable/menuicon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"/>
+    </LinearLayout>
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvCategoryTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Serums"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorPrimary"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Product Grid -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <GridLayout
+            android:id="@+id/productGrid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="3"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/white">
+
+
+            <!-- Product Card 1 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:background="@drawable/product_card_bg"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1">
+
+                <ImageView
+                    android:src="@drawable/serum1"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:text="Radiance Serum"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/textView2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Glowing serum"
+                    android:textColor="@color/black"
+                    android:textSize="20sp"
+                    tools:layout_editor_absoluteX="50dp"
+                    tools:layout_editor_absoluteY="316dp"
+                    tools:ignore="MissingConstraints" />
+
+                <TextView
+                    android:text="Rs.5400"
+                    android:textColor="@color/black"
+                    android:layout_marginTop="2dp"
+                    android:textSize="14sp" />
+
+                <ImageView
+                    android:src="@drawable/ic_cart"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="end"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+            <!-- Product Card 2 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:background="@drawable/product_card_bg"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1">
+
+                <ImageView
+                    android:src="@drawable/serum2"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:scaleType="centerCrop" />
+
+
+                <TextView
+                    android:id="@+id/textView3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="White serum"
+                    android:textColor="@color/black"
+                    android:textSize="20sp"
+                    tools:layout_editor_absoluteX="50dp"
+                    tools:layout_editor_absoluteY="316dp"
+                    tools:ignore="MissingConstraints" />
+
+                <TextView
+                    android:text="Pure Beam"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:text="Rs.5400"
+                    android:textColor="@color/black"
+                    android:layout_marginTop="2dp"
+                    android:textSize="14sp" />
+
+                <ImageView
+                    android:src="@drawable/ic_cart"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="end"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+            <!-- Product Card 3 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:background="@drawable/product_card_bg"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1">
+
+                <ImageView
+                    android:src="@drawable/serum3"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:id="@+id/textView4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rock serum"
+                    android:textColor="@color/black"
+                    android:textSize="20sp"
+                    tools:layout_editor_absoluteX="50dp"
+                    tools:layout_editor_absoluteY="316dp"
+                    tools:ignore="MissingConstraints" />
+
+                <TextView
+                    android:text="Glow Boost Serum"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:text="Rs.5400"
+                    android:textColor="@color/black"
+                    android:layout_marginTop="2dp"
+                    android:textSize="14sp" />
+
+                <ImageView
+                    android:src="@drawable/ic_cart"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="end"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+            <!-- Product Card 4 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:background="@drawable/product_card_bg"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1">
+
+                <ImageView
+                    android:src="@drawable/serum6"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:id="@+id/textView5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Vit c serum"
+                    android:textColor="@color/black"
+                    android:textSize="20sp"
+                    tools:layout_editor_absoluteX="50dp"
+                    tools:layout_editor_absoluteY="316dp"
+                    tools:ignore="MissingConstraints" />
+
+                <TextView
+                    android:text="Almond Glow"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:text="Rs.5400"
+                    android:textColor="@color/black"
+                    android:layout_marginTop="2dp"
+                    android:textSize="14sp" />
+
+                <ImageView
+                    android:src="@drawable/ic_cart"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="end"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:background="@drawable/product_card_bg"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1">
+
+                <ImageView
+                    android:src="@drawable/serum5"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:id="@+id/textView6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Almond serum"
+                    android:textColor="@color/black"
+                    android:textSize="20sp"
+                    tools:layout_editor_absoluteX="50dp"
+                    tools:layout_editor_absoluteY="316dp"
+                    tools:ignore="MissingConstraints" />
+
+                <TextView
+                    android:text="Almond Glow"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:text="Rs.5400"
+                    android:textColor="@color/black"
+                    android:layout_marginTop="2dp"
+                    android:textSize="14sp" />
+
+                <ImageView
+                    android:src="@drawable/ic_cart"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="end"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:background="@drawable/product_card_bg"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1">
+
+                <ImageView
+                    android:src="@drawable/serum4"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:id="@+id/textView7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Aloe serum"
+                    android:textColor="@color/black"
+                    android:textSize="20sp"
+                    tools:layout_editor_absoluteX="50dp"
+                    tools:layout_editor_absoluteY="316dp"
+                    tools:ignore="MissingConstraints" />
+
+                <TextView
+                    android:text="Almond Glow"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:text="Rs.5400"
+                    android:textColor="@color/black"
+                    android:layout_marginTop="2dp"
+                    android:textSize="14sp" />
+
+                <ImageView
+                    android:src="@drawable/ic_cart"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="end"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:background="@drawable/product_card_bg"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1">
+
+                <ImageView
+                    android:src="@drawable/serum9"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:id="@+id/textView8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hydrating serum"
+                    android:textColor="@color/black"
+                    android:textSize="20sp"
+                    tools:layout_editor_absoluteX="50dp"
+                    tools:layout_editor_absoluteY="316dp"
+                    tools:ignore="MissingConstraints" />
+
+                <TextView
+                    android:text="Almond Glow"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:text="Rs.5400"
+                    android:textColor="@color/black"
+                    android:layout_marginTop="2dp"
+                    android:textSize="14sp" />
+
+                <ImageView
+                    android:src="@drawable/ic_cart"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="end"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+        </GridLayout>
+    </ScrollView>
+</LinearLayout>
+
